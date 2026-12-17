@@ -20,11 +20,13 @@ Only the latest release (or the latest `main`, while there is no release) gets s
 
 ## What is in scope
 
-TODO(secure-tree): the parts of numericaloverhang that touch files, the network, credentials or other programs.
+numericaloverhang reads a case name from the command line (or the arrays you pass to `forward`, `backward` and `unsupported` in Python) and prints results. It writes no files, and uses no network, credentials or other programs. `check.py` and the tests read only `reference_overhang.json` from the repository. A crash caused by those inputs is in scope, and so is a problem in how it uses numpy.
 
 ## What is not a vulnerability by itself
 
-TODO(secure-tree): known limits that are how it works.
+- Memory and time grow with the number of cells (one sweep over the layers, a few arrays of the grid's size); choose grids you can afford.
+- The functions trust the arrays you give them: wrong lengths, an unknown build direction or kind give errors or meaningless numbers, not a security problem.
+- Security problems in numpy itself belong to that project.
 
 ## Disclosure
 
