@@ -114,4 +114,6 @@ for the agent's own record.
 
 ## Licence
 
+Copyright © 2026 LudaLunizz.
+
 MIT, see [LICENSE](LICENSE).
