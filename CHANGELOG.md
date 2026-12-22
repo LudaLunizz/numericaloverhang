@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 (2026-12-22)
+
+- README copyright line; no change in the code.
+
 ## 0.1.0 (2026-12-17)
 
 - First release: clean-room referee of the additive-manufacturing layer filter (Langelaar 2016 / 2017):
