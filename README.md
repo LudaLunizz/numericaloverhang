@@ -119,3 +119,5 @@ for the agent's own record.
 Copyright © 2026 LudaLunizz.
 
 MIT, see [LICENSE](LICENSE).
+
+Contact: hello@ludalunizz.com.
