@@ -4,6 +4,8 @@ Clean-room Python reference implementation of the additive-manufacturing layer f
 of Langelaar 2016, extended to 3D as in Langelaar 2017). It is used in topology optimisation to keep a
 design printable without supports. MIT licensed: free for anyone to use, also commercially.
 
+<img src="docs/demo.gif" width="860" alt="numericaloverhang printing a test design layer by layer: the 45 degree arm stays, the shallow arm, the flat shelf and the floating block are cut">
+
 It is a *referee*: a second, independent implementation used to check the numbers of another one, the
 `overhang.rs` module of the
 [Generative Design Engine plugin for SolidCraft](https://github.com/LudaLunizz/Generative-design-plugin-for-SolidCraft).
