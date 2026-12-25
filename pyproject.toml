@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "numericaloverhang"
-version = "0.1.1"
+version = "0.1.2"
 description = "Clean-room referee of the additive-manufacturing layer (overhang) filter: printed density, exact adjoint, unsupported count"
 readme = "README.md"
 license = "MIT"
